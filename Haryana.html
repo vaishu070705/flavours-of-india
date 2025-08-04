@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Haryana Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Haryana Food Cuisine</h1>
+
+    <!-- Besan Masala Roti -->
+    <div class="card">
+      <div class="card-header">🌾 Besan Masala Roti</div>
+      <div class="card-content">
+        <p>A nutritious, spicy flatbread made with gram flour and Indian spices. It’s a traditional favorite in Haryana, often enjoyed with curd or pickles.</p>
+        <img src="state image/photo hariyana.jpg" alt="Besan Masala Roti">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>1 cup besan (gram flour)</li>
+          <li>1/4 cup whole wheat flour</li>
+          <li>1 small onion, finely chopped</li>
+          <li>2 green chilies, finely chopped</li>
+          <li>1 tsp ajwain (carom seeds)</li>
+          <li>1/2 tsp turmeric, 1 tsp red chili powder, salt to taste</li>
+          <li>Fresh coriander leaves, chopped</li>
+          <li>Water to knead</li>
+          <li>Ghee or oil for cooking</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Mix all dry ingredients with onions, green chilies, and coriander.</li>
+          <li>Gradually add water and knead to a soft dough.</li>
+          <li>Divide into equal balls, roll into rotis.</li>
+          <li>Cook on a hot tawa, applying ghee/oil until golden spots appear.</li>
+          <li>Serve hot with curd, pickle, or butter.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Earthy, spicy, and satisfying with a rustic Haryanvi touch.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>High in protein and fiber from besan.</li>
+            <li>Spices aid in digestion and metabolism.</li>
+            <li>Perfect as a wholesome breakfast or light dinner.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                       	Estimated Calories</li>
+            <li> Besan (1/2 cup)                        ~180 kcal</li>
+            <li> Whole Wheat Flour (1/4 cup)            ~100 kcal</li>
+            <li> Ghee/Oil (1 tsp per roti)              ~45 kcal</li>
+            <li> Spices, Onion, Herbs                   ~20 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Besan Masala Roti – Haryana</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🔥 Amrik Sukhdev, Murthal</div>
+        <div class="card-content open">
+          <img src="state image/amrik hotel.jpg" alt="Amrik Sukhdev, Murthal">
+          <p>Famous for North Indian delights, Amrik Sukhdev serves a hearty version of besan masala roti with lassi and butter on the side.</p>
+          <p><strong>Address:</strong> GT Road, Murthal, Haryana</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3458.2144285699325!2d77.08792037552006!3d29.03610197499745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390da678aef8d1ed%3A0x79fc213f8a71fc7f!2sAmrik%20Sukhdev%20Dhaba!5e0!3m2!1sen!2sin!4v1680272900000!5m2!1sen!2sin" 
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍛 Mannat Haveli, Murthal</div>
+        <div class="card-content open">
+          <p>Combining village-style ambiance with traditional cuisine, their besan roti is rustic and filling – best paired with white butter and jaggery.</p>
+          <p><strong>Address:</strong> NH-1, Murthal, Haryana</p>
+          <!-- src="https://lh3.googleusercontent.com/gps-cs-s/AB5caB-V1YkzrO9mJNPYIKOoEnEjOmrRObhD8l-49Kyrih6bdC0PUT0BRK5vmK-atPccCIpqWtpdhFLtM1SPepIK0CtGy3bTJeruqODiru7kxZJckGKi22nIC4foFy3bivzXu7lLYaS-Qw=s1360-w1360-h1020"  -->
+          <iframe 
+          src="https://www.bing.com/maps/geoplat/REST/v1/Imagery/Map/RoadVibrant/29.06525,77.063141/15?ms=312,200&sv=9.38&ml=Basemap,LandCover,Landmarks&key=AnTcaqBi2ypp0xI-OZNi4W_ik2KhjgpqioTAtXLC8GzkMBQRMlyxvxyTnd5b73im&c=en-US&ur=in&fmt=jpeg&od=2&shading=hill&logo=n&da=ro&pp=29.06525,77.063141;rstp.ss;Mannat+Haveli" 
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

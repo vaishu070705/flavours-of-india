@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Himachal Pradesh Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🏔️ Himachal Pradesh Food Cuisine</h1>
+
+    <!-- Chana Madra -->
+    <div class="card">
+      <div class="card-header">🍛 Chana Madra (Chickpeas in Yogurt Gravy)</div>
+      <div class="card-content">
+        <p>Chana Madra is a creamy, tangy dish from Himachal Pradesh made using chickpeas, yogurt, and aromatic spices. It is a highlight of the traditional Dham platter.</p>
+        <img src="state image/27-chana-madra.jpg" alt="Chana Madra">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>1 cup boiled chickpeas</li>
+          <li>1 cup thick yogurt (whisked)</li>
+          <li>1 tbsp gram flour (besan)</li>
+          <li>1 tsp cumin and mustard seeds</li>
+          <li>1-inch ginger (grated)</li>
+          <li>2 green chilies</li>
+          <li>1/2 tsp turmeric, pinch of asafoetida, salt to taste</li>
+          <li>2 tbsp oil or ghee</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Heat ghee, add cumin, mustard, ginger, and chilies.</li>
+          <li>Stir in besan and cook lightly.</li>
+          <li>Add yogurt gradually while stirring continuously to avoid curdling.</li>
+          <li>Mix in turmeric, salt, and asafoetida.</li>
+          <li>Add chickpeas and simmer for 10–15 mins until creamy and flavorful.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Creamy, spiced, and slightly tangy — a festive dish of Himachali Dham.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Chickpeas are high in protein and fiber.</li>
+            <li>Yogurt supports gut health and immunity.</li>
+            <li>Low-oil preparation makes it heart-friendly.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                      Estimated Calories</li>
+            <li>Chickpeas (1 cup cooked)      ~270 kcal</li>
+            <li>Yogurt (1 cup)                ~150 kcal</li>
+            <li>Ghee (2 tbsp)                 ~240 kcal</li>
+            <li>Spices & Others               ~40 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Famous Restaurants Section -->
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Chana Madra – Himachal Pradesh</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🍽️ Himachali Rasoi, Shimla</div>
+        <div class="card-content open">
+          <img src="state image/Shimla-3-1734439133.jpg" alt="Himachali Rasoi">
+          <p>This cozy restaurant serves authentic Himachali cuisine, including Chana Madra and the complete Dham platter.</p>
+          <p><strong>Address:</strong> Middle Bazaar, Mall Road, Shimla, Himachal Pradesh</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3431.9045521492146!2d77.17165607470297!3d31.10481437433604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390578db5f2670a7%3A0x3e81b13a9cda19ae!2sHimachali%20Rasoi!5e0!3m2!1sen!2sin!4v1714040000000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🏡 Café Simz, Manali</div>
+        <div class="card-content open">
+          <p>Café Simz is a charming café in Old Manali known for its fusion dishes and Pahadi specialties like Madra and Siddu.</p>
+          <p><strong>Address:</strong> Old Manali Road, Himachal Pradesh</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3425.771351964793!2d77.182336874708!3d32.24300168113408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390487fbf39d4311%3A0x7053c7be4c78b30e!2sCafe%20Simz!5e0!3m2!1sen!2sin!4v1714041000000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

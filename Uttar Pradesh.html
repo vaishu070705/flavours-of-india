@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uttar Pradesh Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Uttar Pradesh Food Cuisine</h1>
+
+    <!-- Galouti Kebab -->
+    <div class="card">
+      <div class="card-header">🥩 Galouti Kebab</div>
+      <div class="card-content">
+        <p>Galouti Kebab, a melt-in-the-mouth delicacy from Lucknow, was originally created for a toothless Nawab! Made with finely minced meat and a rich blend of spices.</p>
+        <img src="state image/Uttar Pradesh-Rajma Galouti Kebab.jpg" alt="Galouti Kebab">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>500g finely minced mutton</li>
+          <li>1 tbsp raw papaya paste (meat tenderizer)</li>
+          <li>2 onions, fried until golden and crushed</li>
+          <li>1 tbsp ginger garlic paste</li>
+          <li>1 tsp garam masala</li>
+          <li>½ tsp nutmeg and mace powder</li>
+          <li>2 tbsp gram flour (besan), roasted</li>
+          <li>2 tbsp ghee</li>
+          <li>Salt to taste</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Mix all ingredients with the minced meat thoroughly.</li>
+          <li>Let the mixture marinate for at least 2–3 hours (overnight preferred).</li>
+          <li>Shape into small patties and shallow fry on a low flame in ghee.</li>
+          <li>Cook till golden brown on both sides and serve hot with mint chutney or paratha.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Smoky, rich, and incredibly tender with a medley of royal Awadhi spices.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>High protein from mutton supports muscle health.</li>
+            <li>Spices like clove and cinnamon promote digestion.</li>
+            <li>Ginger and garlic have antibacterial properties.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                         Estimated Calories</li>
+            <li>Mutton (200g cooked)              ~330 kcal</li>
+            <li>Ghee (1 tbsp)                     ~120 kcal</li>
+            <li>Fried Onions (1 medium)           ~100 kcal</li>
+            <li>Spices & other ingredients        ~50 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Galouti Kebab – Uttar Pradesh</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🔥 Tunday Kababi, Lucknow</div>
+        <div class="card-content open">
+          <img src="state image/Tunday Kababi, Lucknow.jpg" alt="Tunday Kababi">
+          <p>Iconic spot in Lucknow, known across India for its legendary Galouti Kebabs served with ulte tawe ka paratha.</p>
+          <p><strong>Ambience:</strong> A heritage eatery packed with locals and tourists alike.</p>
+          <p><strong>Address:</strong> Near Akbari Gate, Chowk, Lucknow, Uttar Pradesh</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.6381120522064!2d80.93340657535918!3d26.857421776673675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd5469d2a31f%3A0x882e32622fd80d37!2sTunday%20Kababi!5e0!3m2!1sen!2sin!4v1680272200000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍛 Dastarkhwan, Lucknow</div>
+        <div class="card-content open">
+          <p>Famous for Mughlai cuisine, Dastarkhwan serves one of the most authentic and succulent Galouti Kebabs in the city.</p>
+          <p><strong>Address:</strong> Lalbagh, Hazratganj, Lucknow, Uttar Pradesh</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.440173048709!2d80.94689287535944!3d26.863062776670386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd536f693c91%3A0x57cc8e3bb3c68a5e!2sDastarkhwan!5e0!3m2!1sen!2sin!4v1680272300000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

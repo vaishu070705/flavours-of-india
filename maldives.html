@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maldives Cuisine - Garudhiya</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Maldives Cuisine</h1>
+
+    <!-- Garudhiya -->
+    <div class="card">
+      <div class="card-header">🐟 Garudhiya (Maldivian Fish Soup)</div>
+      <div class="card-content">
+        <p>Garudhiya is a clear Maldivian fish soup traditionally made with tuna, salt, and water. It's served hot with rice, lime, chili, and sometimes fried onions or coconut.</p>
+        <img src="state image/Maldives-Mas huni.jpg" alt="Garudhiya Fish Soup">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>500g fresh tuna (preferably skipjack), cut into chunks</li>
+          <li>1 liter water</li>
+          <li>1 medium onion, sliced</li>
+          <li>2 garlic cloves, crushed</li>
+          <li>1-2 green chilies, slit</li>
+          <li>Salt to taste</li>
+          <li>Juice of 1 lime</li>
+          <li>Optional: Fried onions, coconut sambal, curry leaves</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>In a large pot, combine tuna chunks with water, salt, onion, garlic, and green chilies.</li>
+          <li>Bring to a boil, then reduce to a simmer. Skim off any scum or froth from the top.</li>
+          <li>Simmer for 20–25 minutes until the fish is tender and broth is clear and flavorful.</li>
+          <li>Add lime juice at the end for a fresh tangy taste.</li>
+          <li>Serve hot with steamed rice, fried onions, coconut sambal, and extra lime wedges.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Clean, salty, and citrusy — warming and protein-rich!</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>High in lean protein from tuna, supports muscle repair.</li>
+            <li>Low-fat and light on the stomach.</li>
+            <li>Onions and lime offer antioxidants and aid digestion.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Tuna (200g cooked)                    ~240 kcal</li>
+            <li>Onion & Garlic                        ~30 kcal</li>
+            <li>Chilies & Lime                        ~10 kcal</li>
+            <li>Rice (1 cup cooked, served separately)~200 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Famous Restaurants Section -->
+    <div class="container">
+      <h2 class="section-heading">📍 Where to Try Garudhiya – Maldives</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🏝️ Seagull Café House, Malé</div>
+        <div class="card-content open">
+          <img src="state image/Seagull Café House, Malé.jpg" alt="Seagull Café, Malé">
+          <p>Known for its traditional and contemporary Maldivian dishes, Seagull Café House serves authentic Garudhiya with coconut and rice sides.</p>
+          <p><strong>Address:</strong> Fareedhee Magu, Malé, Maldives</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.9934200622754!2d73.51047437421063!3d4.175441396752413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b3f7f1f3cd7f84f%3A0xdf0f6a9b1a8a52cf!2sSeagull%20Cafe%20House!5e0!3m2!1sen!2sin!4v1680276600000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🐚 Symphony Restaurant, Malé</div>
+        <div class="card-content open">
+          <p>Symphony is one of the oldest eateries in Malé, popular for its local Maldivian dishes including Garudhiya and grilled reef fish combos.</p>
+          <p><strong>Address:</strong> Athamaa Goalhi, Malé, Maldives</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.9920586613163!2d73.51029167421066!3d4.175597296752307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b3f7f1b1f8cdcf7%3A0xf190431fcf5f3d6e!2sSymphony%20Restaurant!5e0!3m2!1sen!2sin!4v1680276700000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

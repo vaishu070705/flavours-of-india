@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tamil Nadu Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Tamil Nadu Food Cuisine</h1>
+
+    <!-- Chettinad Chicken Curry -->
+    <div class="card">
+      <div class="card-header">🌶️ Chettinad Chicken Curry</div>
+      <div class="card-content">
+        <p>A fiery and flavorful chicken curry from the Chettinad region of Tamil Nadu, known for its bold spices and rich aroma.</p>
+        <img src="state image/Tamilnadu-Chettinad Chicken Curry.jpg" alt="Chettinad Chicken Curry">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>500g chicken (bone-in preferred)</li>
+          <li>2 onions, finely sliced</li>
+          <li>2 tomatoes, chopped</li>
+          <li>1 tbsp ginger garlic paste</li>
+          <li>1 tsp fennel seeds</li>
+          <li>1 tsp black peppercorns</li>
+          <li>2 dried red chilies</li>
+          <li>1 tbsp coriander seeds</li>
+          <li>1 tsp cumin seeds</li>
+          <li>Cinnamon, cloves, cardamom</li>
+          <li>Coconut (grated or paste)</li>
+          <li>Salt and oil to taste</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Dry roast spices and grind to a powder. Set aside.</li>
+          <li>Heat oil and sauté onions until golden brown. Add ginger garlic paste.</li>
+          <li>Add chopped tomatoes and cook until soft.</li>
+          <li>Add chicken pieces, salt, and spice powder. Cook until chicken is sealed.</li>
+          <li>Stir in coconut paste and cook for a few more minutes.</li>
+          <li>Add water, cover, and simmer until chicken is cooked and gravy thickens.</li>
+          <li>Garnish with curry leaves and serve hot with rice or parotta.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Spicy, aromatic, and deeply satisfying with earthy southern spices.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>High in protein from chicken.</li>
+            <li>Spices like black pepper and cumin aid digestion.</li>
+            <li>Coconut provides good fats and flavor depth.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                       	Estimated Calories</li>
+            <li> Chicken (200g cooked)	             ~330 kcal</li>
+            <li> Coconut paste (¼ cup)	             ~180 kcal</li>
+            <li> Onions, tomatoes, and spices       ~100 kcal</li>
+            <li> Oil (1 tbsp)                       ~120 kcal</li>
+            <li> Rice (1 cup cooked)                ~200 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Chettinad Cuisine – Tamil Nadu</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🍛 The Bangala, Karaikudi</div>
+        <div class="card-content open">
+          <img src="state image/The Bangala, Karaikudi.jpg" alt="The Bangala, Karaikudi">
+          <p>A heritage hotel serving traditional Chettinad meals in an authentic ambiance. Their Chettinad Chicken Curry is a must-try!</p>
+          <p><strong>Address:</strong> Devakottai Road, Karaikudi, Tamil Nadu</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3932.464053504819!2d78.7772949746936!3d10.06672127259365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b006ff6cf85db61%3A0x7ebed01c0b3620d2!2sThe%20Bangala!5e0!3m2!1sen!2sin!4v1680272900000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍗 Annalakshmi Restaurant, Chennai</div>
+        <div class="card-content open">
+          <p>Famous for serving Tamil Brahmin and Chettinad cuisine in a traditional setting. A good place to try homestyle dishes with flair.</p>
+          <p><strong>Address:</strong> Mount Road, Chennai, Tamil Nadu</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3914.179699876604!2d80.2569460747125!3d13.061647915096248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5266df63b9cfcf%3A0xd4536c68c9e88a98!2sAnnalakshmi!5e0!3m2!1sen!2sin!4v1680273000000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

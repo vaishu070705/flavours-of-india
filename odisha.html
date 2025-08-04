@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Odisha Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Odisha Food Cuisine</h1>
+
+    <!-- Dalma -->
+    <div class="card">
+      <div class="card-header">🥣 Dalma (Lentil and Vegetable Curry)</div>
+      <div class="card-content">
+        <p>Dalma is a wholesome and traditional dish from Odisha, made with lentils and vegetables, and tempered with panch phoron. It is often served in temples and homes alike.</p>
+        <img src="state image/Odisha-Dalma.jpg" alt="Dalma">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>1 cup toor dal (split pigeon peas)</li>
+          <li>1 potato, cubed</li>
+          <li>1 raw banana, chopped</li>
+          <li>1/2 cup pumpkin, cubed</li>
+          <li>1/2 cup chopped brinjal</li>
+          <li>1 tomato, chopped</li>
+          <li>1/2 tsp turmeric, salt to taste</li>
+          <li>1 tsp grated ginger</li>
+          <li>For tempering: 1 tsp panch phoron, 2 dry red chilies, 1 tbsp ghee</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Pressure cook dal with turmeric and all vegetables (except tomato) until soft.</li>
+          <li>Mash lightly and add tomato, simmer for 5–7 minutes.</li>
+          <li>Heat ghee in a pan, add panch phoron and red chilies.</li>
+          <li>Pour tempering into dal. Add salt and simmer a bit more.</li>
+          <li>Serve hot with steamed rice and a spoon of ghee on top.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Mildly spiced, earthy, and nourishing with a touch of traditional temple-style taste.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>High protein and fiber from lentils and vegetables.</li>
+            <li>Low in fat and rich in micronutrients.</li>
+            <li>Easy on the stomach and excellent for digestion.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                       	Estimated Calories</li>
+            <li>Toor Dal (1 cup cooked)           ~180 kcal</li>
+            <li>Mixed Vegetables (1 cup)          ~80 kcal</li>
+            <li>Ghee (1 tbsp)                     ~120 kcal</li>
+            <li>Spices & Others                   ~20 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Dalma – Odisha</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🔥 Dalma Restaurant, Bhubaneswar</div>
+        <div class="card-content open">
+          <img src="state image/Dalma Restaurant, Bhubaneswar.jpg" alt="Dalma Restaurant Bhubaneswar">
+          <p>Dalma Restaurant is a popular place to enjoy authentic Odia cuisine, especially their signature Dalma and traditional thali.</p>
+          <p>Ambience: Simple, family-style seating with local vibes.</p>
+          <p><strong>Address:</strong> Sahid Nagar, Bhubaneswar, Odisha</p>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.7935012587066!2d85.83400887473724!3d20.276029710762624!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1909bfc7ff84f3%3A0xbcc28b4c77a893c3!2sDalma%20Restaurant!5e0!3m2!1sen!2sin!4v1680272340000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍛 Odisha Hotel, Cuttack</div>
+        <div class="card-content open">
+          <p>Well-known for its authentic Odia thalis, Odisha Hotel in Cuttack serves a hearty Dalma prepared with seasonal vegetables and traditional flavors.</p>
+          <p><strong>Address:</strong> Buxi Bazaar, Cuttack, Odisha</p>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3817.7417826806375!2d85.84190337473934!3d20.462946006810344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a190904b22cf0c1%3A0x3a0c663b4ec3f0dc!2sOdisha%20Hotel!5e0!3m2!1sen!2sin!4v1680272440000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

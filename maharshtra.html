@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maharashtra Cuisine - Vada Pav</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Maharashtra Food Cuisine</h1>
+
+    <!-- Vada Pav -->
+    <div class="card">
+      <div class="card-header">🍔 Vada Pav (Spicy Potato Fritter Sandwich)</div>
+      <div class="card-content">
+        <p>Vada Pav is Mumbai’s beloved street snack — a spicy potato dumpling tucked inside a bun, served with garlic chutney and fried green chili. It’s simple, bold, and full of flavor.</p>
+        <img src="state image/Maharshtra-Vada pav.jpg" alt="Vada Pav">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>4 pav (soft bread buns)</li>
+          <li>4 medium potatoes (boiled & mashed)</li>
+          <li>1 tsp mustard seeds</li>
+          <li>1/2 tsp turmeric powder</li>
+          <li>1 tbsp ginger-garlic paste</li>
+          <li>2 green chilies, chopped</li>
+          <li>Salt to taste</li>
+          <li>Oil for frying</li>
+          <li>1 cup besan (gram flour) for batter</li>
+          <li>1/4 tsp baking soda</li>
+          <li>Garlic chutney & fried green chilies for serving</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>In a pan, heat oil and splutter mustard seeds. Add ginger-garlic paste, green chilies, turmeric, and mashed potatoes. Mix well and let it cool.</li>
+          <li>Shape the potato mixture into balls.</li>
+          <li>Prepare a smooth besan batter with water, salt, and baking soda.</li>
+          <li>Dip potato balls in batter and deep fry till golden and crispy.</li>
+          <li>Slit pav buns and apply garlic chutney inside.</li>
+          <li>Insert hot vada inside the pav and serve with fried green chilies.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Spicy, crispy, comforting — the ultimate Mumbai street food experience!</div>
+
+        <div class="health">
+          <strong>Health Info:</strong>
+          <ul>
+            <li>Great source of carbs for energy.</li>
+            <li>Spices aid digestion and flavor.</li>
+            <li>Can be made healthier by air frying or shallow frying the vada.</li>
+          </ul>
+          <strong>Calories (approx.):</strong>
+          <ul>
+            <li>Vada (1 pc fried)         ~200 kcal</li>
+            <li>Pav bun (1 piece)         ~150 kcal</li>
+            <li>Chutneys & oil            ~50 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Famous Restaurants Section -->
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Places for Vada Pav – Maharashtra</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🔥 Anand Stall, Ville Parle – Mumbai</div>
+        <div class="card-content open">
+          <img src="state image/Anand Stall, Ville Parle – Mumbai.webp" alt="Anand Vada Pav">
+          <p>One of the most iconic vada pav joints in Mumbai, located right outside Mithibai College.</p>
+          <p><strong>Address:</strong> Near Mithibai College, Ville Parle West, Mumbai</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.9339058229857!2d72.83414097489417!3d19.421293042092934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b74c84b296c9%3A0x19148be9d3b84ad3!2sAnand%20Stall!5e0!3m2!1sen!2sin!4v1680273600000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍴 Ashok Vada Pav, Dadar</div>
+        <div class="card-content open">
+          <p>A legendary vada pav seller, known for his spicy chutneys and crispy vadas.</p>
+          <p><strong>Address:</strong> Dadar Shivaji Park, Mumbai, Maharashtra</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.933255857951!2d72.83698881441954!3d18.137479987685334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce03636b03b7%3A0xb8489474ef6e5a57!2sAshok%20Vada%20Pav!5e0!3m2!1sen!2sin!4v1680273500000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

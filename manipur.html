@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manipur Cuisine - Morok Metpa</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Manipur Cuisine</h1>
+
+    <!-- Morok Metpa -->
+    <div class="card">
+      <div class="card-header">🌶️ Morok Metpa (Spicy Chili-Garlic Chutney)</div>
+      <div class="card-content">
+        <p>Morok Metpa is a fiery, tangy chutney made with roasted green chilies, garlic, and other spices. It's an essential accompaniment to rice and a popular dish in Manipuri households.</p>
+        <img src="state image/Manipur-Morok metpa.webp" alt="Morok Metpa">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>10-12 green chilies (fresh or dried)</li>
+          <li>6-7 garlic cloves, peeled</li>
+          <li>1 tsp roasted cumin seeds</li>
+          <li>1 tbsp sesame seeds (optional)</li>
+          <li>Salt to taste</li>
+          <li>1 tsp mustard oil</li>
+          <li>1 small onion, finely chopped (optional)</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Roast the green chilies and garlic in a pan until they get slightly charred and soft.</li>
+          <li>Grind the roasted chilies, garlic, and roasted cumin seeds into a coarse paste. You can add a little water to adjust the consistency.</li>
+          <li>In a small pan, heat mustard oil and sauté chopped onions (optional) until golden brown.</li>
+          <li>Mix the ground paste into the sautéed onions and cook for 2-3 minutes, allowing the flavors to meld.</li>
+          <li>Once done, remove from heat and transfer to a serving bowl. Add salt to taste and mix well.</li>
+          <li>Serve Morok Metpa with steamed rice, fish curry, or any other dish of your choice.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Spicy, tangy, and aromatic – a perfect accompaniment to rice and meat dishes.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Green chilies contain capsaicin, which boosts metabolism and promotes weight loss.</li>
+            <li>Garlic is known for its heart-health benefits and antibacterial properties.</li>
+            <li>Roasted cumin and sesame seeds aid digestion and provide essential minerals.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Green Chilies (10-12)                     ~30 kcal</li>
+            <li>Garlic (6-7 cloves)                       ~30 kcal</li>
+            <li>Mustard Oil (1 tsp)                       ~40 kcal</li>
+            <li>Onion (1 small)                           ~40 kcal</li>
+            <li>Sesame Seeds (1 tbsp, optional)           ~50 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Famous Restaurants Section -->
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Places for Morok Metpa – Manipur</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🌿 Hotel Imphal, Imphal</div>
+        <div class="card-content open">
+          <img src="state image/Hotel Imphal, Imphal.jpg" alt="Hotel Imphal, Imphal">
+          <p>Hotel Imphal is one of the best places to try authentic Manipuri cuisine, including the fiery Morok Metpa paired with rice and local delicacies.</p>
+          <p><strong>Address:</strong> MG Avenue, Imphal, Manipur</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3646.3011170764396!2d93.95232057492744!3d24.81883647458027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x374de227f3be3c35%3A0xe7b12a1a0728a9ab!2sHotel%20Imphal!5e0!3m2!1sen!2sin!4v1680275400000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍲 Manipur Bistro, Imphal</div>
+        <div class="card-content open">
+          <p>Known for its authentic Manipuri dishes, Manipur Bistro serves traditional dishes like Morok Metpa with fish and rice. A perfect place to experience local flavors.</p>
+          <p><strong>Address:</strong> Babupara, Imphal, Manipur</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3646.268187264213!2d93.95074237492742!3d24.81743617458035!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x374de20e1eae88e5%3A0x40f8c77b344057d!2sManipur%20Bistro!5e0!3m2!1sen!2sin!4v1680275700000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

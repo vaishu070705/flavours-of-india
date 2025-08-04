@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chhattisgarh Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Chhattisgarh Food Cuisine</h1>
+
+    <!-- Chana Samosa -->
+    <div class="card">
+      <div class="card-header">🥟 Chana Samosa (Chickpea Stuffed Samosa)</div>
+      <div class="card-content">
+        <p>A beloved street food of Chhattisgarh, Chana Samosa is known for its spicy chickpea filling served with tangy chutneys.</p>
+        <img src="state image/Chattisgarh-Chana Samosa.jpg" alt="Chana Samosa">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>For Filling: 1 cup boiled chickpeas</li>
+          <li>1 chopped onion, green chilies</li>
+          <li>Spices: chili powder, turmeric, garam masala, chaat masala</li>
+          <li>Fresh coriander leaves</li>
+          <li>For dough: 2 cups all-purpose flour, 2 tbsp oil, salt, water</li>
+          <li>Oil for deep frying</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Prepare dough with flour, oil, salt, and water. Let it rest.</li>
+          <li>Heat oil, sauté onions and green chilies, then add chickpeas and spices.</li>
+          <li>Mash slightly and cook the mixture till well combined. Cool it.</li>
+          <li>Divide dough, roll into circles, cut in half and shape cones.</li>
+          <li>Stuff with filling, seal edges, and deep fry until golden brown.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Crispy, spicy, tangy – a street-style delight!</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Chickpeas are rich in fiber and protein, aiding digestion and fullness.</li>
+            <li>Spices provide antioxidants and boost metabolism.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                       	Estimated Calories</li>
+            <li>Chickpeas (1 cup)                    ~270 kcal</li>
+            <li>Flour & Oil (1 samosa)               ~180 kcal</li>
+            <li>Chutneys & Garnish                   ~50 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Places for Chana Samosa – Chhattisgarh</h2>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍛 Manju Mamta Restaurant, Raipur</div>
+        <div class="card-content open">
+          <!-- <img src="/state image/Manju Mamta Restaurant, Raipur.jpg" alt="Manju Mamta Restaurant, Raipur"> -->
+          <img src="https://th.bing.com/th/id/OIP.DQ7pHIQ1PRsWJsSCK22ZjQHaEK?w=290&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Manju Mamta Restaurant, Raipur">
+         
+          <p>For those who appreciate quality food, a warm atmosphere, and attentive service, Manju Mamta Restaurant in Ramsagar Para, Raipur-Chhattisgarh is a must-visit .</p>
+          <p><strong>Address:</strong> Mahatma Gandhi Rd, Jawahar Nagar, Raipur, Chhattisgarh</p>
+          <!-- src="https://lh3.googleusercontent.com/gps-cs-s/AB5caB-sBcg7nvXXhKEvHBVwixTRqt2Lv8QN80U8lwc3ixaIPNXalKjjwiXGZfgaBHJAeXpTtt5m_1c90dcicLWEnwJEUkRJ3-FUcilwqlGg__XkCBaHZ8H1xEeC8p3XFChChodLy0TC=s1360-w1360-h1020" -->
+          <iframe 
+            src="https://www.bing.com/maps/geoplat/REST/v1/Imagery/Map/RoadVibrant/21.244196,81.633873/15?ms=648,183&sv=9.38&ml=Basemap,LandCover,Landmarks,OsmBuildings&key=AnTcaqBi2ypp0xI-OZNi4W_ik2KhjgpqioTAtXLC8GzkMBQRMlyxvxyTnd5b73im&c=en-US&ur=in&fmt=jpeg&od=1&shading=hill&logo=n&da=ro&pp=21.244196,81.633873;dfp;Manju+Mamta"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

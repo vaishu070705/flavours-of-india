@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>New Delhi Cuisine - Chhole Bhature</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ New Delhi Food Cuisine</h1>
+
+    <!-- Chhole Bhature -->
+    <div class="card">
+      <div class="card-header">🥘 Chhole Bhature</div>
+      <div class="card-content">
+        <p>Chhole Bhature is a classic Delhi street food consisting of spicy chickpeas (chhole) served with puffed, deep-fried bread (bhature). Best enjoyed hot with onions, pickle, and a glass of lassi.</p>
+        <img src="state image/New Delhi-Chhole Bhature.jpg" alt="Chhole Bhature">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>1 cup dried chickpeas (kabuli chana)</li>
+          <li>2 medium onions, chopped</li>
+          <li>2 tomatoes, chopped</li>
+          <li>1 tbsp ginger-garlic paste</li>
+          <li>1 tsp cumin seeds</li>
+          <li>1 tsp garam masala</li>
+          <li>1 tsp red chili powder</li>
+          <li>1/2 tsp turmeric</li>
+          <li>1 tsp coriander powder</li>
+          <li>Salt to taste</li>
+          <li>Fresh coriander leaves</li>
+        </ul>
+
+        <div class="section-title">For Bhature:</div>
+        <ul>
+          <li>1.5 cups all-purpose flour (maida)</li>
+          <li>1/4 cup curd</li>
+          <li>1/2 tsp baking soda</li>
+          <li>Salt to taste</li>
+          <li>Oil for deep frying</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Soak chickpeas overnight and pressure cook until soft.</li>
+          <li>Sauté cumin, onions, and ginger-garlic paste until golden.</li>
+          <li>Add tomatoes and spices, cook until oil separates.</li>
+          <li>Add chickpeas, mix well, and simmer for 10–15 minutes. Garnish with coriander.</li>
+          <li>For bhature, knead all ingredients into soft dough and rest for 2–3 hours.</li>
+          <li>Roll into circles and deep fry until golden and puffed.</li>
+          <li>Serve hot with chhole, onions, and lemon.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Spicy, tangy, and rich — a Delhi favorite comfort meal.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Chickpeas are high in protein and fiber.</li>
+            <li>Contains iron, folate, and B vitamins.</li>
+            <li>Best enjoyed occasionally due to frying.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Chhole (1 bowl)            ~250 kcal</li>
+            <li>Bhature (1 piece)          ~300 kcal</li>
+            <li>Pickle & Salad             ~50 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Famous Restaurants Section -->
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Places for Chhole Bhature – New Delhi</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🍛 Sita Ram Diwan Chand, Paharganj</div>
+        <div class="card-content open">
+          <img src="state image/Sita Ram Diwan Chand, Paharganj.jpg" alt="Sita Ram Diwan Chand">
+          <p>One of Delhi's oldest and most iconic spots for soft, perfectly puffed bhature and tangy chhole.</p>
+          <p><strong>Address:</strong> Chuna Mandi, Paharganj, New Delhi</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d112089.83233895673!2d77.07805904999999!3d28.6448001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd54e6a001bd%3A0x51b7b4be2f510c6b!2sSita%20Ram%20Diwan%20Chand!5e0!3m2!1sen!2sin!4v1680277500000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+      
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍽️ Chache Di Hatti, Kamla Nagar</div>
+        <div class="card-content open">
+          <img src="https://curlytales.com/wp-content/uploads/2019/03/cholebhature-1.jpg" alt="Sita Ram Diwan Chand">
+          <p>A student favorite, Chache Di Hatti is legendary for its flavorful chhole and soft bhature near Delhi University.</p>
+          <p><strong>Address:</strong> Kamla Nagar Market, North Campus, Delhi</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.145148754416!2d77.20387777526994!3d28.593844975689842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce26b17456df3%3A0x6fcb4bb9c26c2f74!2sChache%20Di%20Hatti!5e0!3m2!1sen!2sin!4v1680277600000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

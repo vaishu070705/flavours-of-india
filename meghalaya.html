@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meghalaya Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="section-heading">🍽️ Meghalaya Food Cuisine</h1>
+
+  <!-- Jadoh -->
+  <div class="card">
+    <div class="card-header">🍲 Jadoh (Khasi Rice & Meat Dish)</div>
+    <div class="card-content">
+      <p>Jadoh is a traditional Khasi delicacy made with red rice and pork, flavored with local spices and herbs. It's often served during cultural celebrations and family feasts.</p>
+      <img src="state image/Meghalaya-Jadoh-or-Khasi.jpg" alt="Jadoh">
+
+      <div class="section-title">🧂 Ingredients:</div>
+      <ul>
+        <li>2 cups red rice (or basmati rice)</li>
+        <li>500g pork (with some fat)</li>
+        <li>1 onion, chopped</li>
+        <li>2-3 garlic cloves, minced</li>
+        <li>1-inch ginger, grated</li>
+        <li>Green chilies (to taste)</li>
+        <li>Black pepper, bay leaf, turmeric, salt</li>
+        <li>Mustard oil (2-3 tbsp)</li>
+        <li>Fresh coriander for garnish</li>
+      </ul>
+
+      <div class="section-title">👨‍🍳 Procedure:</div>
+      <ol>
+        <li>Heat mustard oil and sauté bay leaf, onions, garlic, and ginger.</li>
+        <li>Add chopped pork and fry until browned.</li>
+        <li>Stir in turmeric, black pepper, and salt. Add green chilies.</li>
+        <li>Add rice and fry for 2-3 minutes.</li>
+        <li>Add water (1:2 ratio), cover and cook on low flame till rice and pork are tender.</li>
+        <li>Garnish with coriander and serve hot.</li>
+      </ol>
+
+      <div class="highlight">Flavor: Earthy, hearty, and aromatic with the richness of pork and warmth of native spices.</div>
+
+      <div class="health">
+        <strong>Health Benefits:</strong>
+        <ul>
+          <li>Pork is a good source of protein and essential minerals.</li>
+          <li>Red rice is rich in fiber and antioxidants.</li>
+          <li>Spices like ginger and garlic help in digestion and immunity.</li>
+        </ul>
+        <strong>Calories:</strong>
+        <ul>
+          <li>Component                          Estimated Calories</li>
+          <li>Red Rice (1 cup cooked)           ~215 kcal</li>
+          <li>Pork (200g cooked)                ~400 kcal</li>
+          <li>Mustard Oil (1 tbsp)              ~120 kcal</li>
+          <li>Onion, spices, herbs              ~30 kcal</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section-heading">📍 Famous Restaurants for Jadoh – Meghalaya</h2>
+
+  <!-- Restaurant 1 -->
+  <div class="card">
+    <div class="card-header">🔥 Trattoria, Shillong</div>
+    <div class="card-content open">
+      <img src="state image/Trattoria, Shillong.jpg" alt="Trattoria Shillong">
+      <p>Trattoria is famous for serving authentic Khasi food including Jadoh, Dohneiiong, and Tungrymbai. A must-visit for traditional flavors in Shillong.</p>
+      <p><strong>Address:</strong> Police Bazaar, Shillong, Meghalaya</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560.8208868493755!2d91.88292217463895!3d25.574249977459317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3750eaa50913a205%3A0x6eaa684ed725d86a!2sTrattoria!5e0!3m2!1sen!2sin!4v1680272400000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <!-- Restaurant 2 -->
+  <div class="card">
+    <div class="card-header">🍛 City Hut Dhaba, Shillong</div>
+    <div class="card-content open">
+      <p>Offers a blend of North Indian and regional North-East Indian cuisine. Their Khasi specials including Jadoh are well-loved.</p>
+      <p><strong>Address:</strong> Earle Holiday Home, Oakland Rd, Shillong, Meghalaya</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560.7562694710954!2d91.88014117463894!3d25.57643637745834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3750eaa568db4c91%3A0x57cf0bc0a58cc35c!2sCity%20Hut%20Family%20Dhaba!5e0!3m2!1sen!2sin!4v1680272500000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  document.querySelectorAll('.card-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const content = header.nextElementSibling;
+      content.classList.toggle('open');
+    });
+  });
+</script>
+
+</body>
+</html>

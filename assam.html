@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Assam Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Assam Food Cuisine</h1>
+
+    <!-- Masor Tenga -->
+    <div class="card">
+      <div class="card-header">🐟 Masor Tenga (Tangy Fish Curry)</div>
+      <div class="card-content">
+        <p>Masor Tenga is a light and tangy Assamese fish curry made with tomatoes, lemon, and seasonal herbs. It’s typically eaten with plain rice, especially during summer.</p>
+        <img src="state image/Assam-Masor Tenga.png" alt="Masor Tenga">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>500g fresh river fish (Rohu preferred)</li>
+          <li>2 medium tomatoes, chopped</li>
+          <li>1 tbsp mustard seeds</li>
+          <li>1 green chili, slit</li>
+          <li>1 tbsp mustard oil</li>
+          <li>1/2 tsp turmeric powder</li>
+          <li>Salt to taste</li>
+          <li>Juice of 1 lemon or Thekera (dried Garcinia fruit) for sourness</li>
+          <li>Fresh coriander leaves for garnish</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Clean fish and marinate with turmeric and salt. Shallow fry in mustard oil until golden brown.</li>
+          <li>In the same oil, add mustard seeds and let them splutter.</li>
+          <li>Add chopped tomatoes and green chilies, cook till soft.</li>
+          <li>Add water and let it simmer. Add salt and bring it to a boil.</li>
+          <li>Gently drop in fried fish pieces and cook for 5–7 minutes.</li>
+          <li>Finish with lemon juice or soaked thekera and garnish with coriander.</li>
+          <li>Serve hot with steamed rice.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Light, tangy, and aromatic — a refreshing summer curry.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Rich in omega-3 from fish for heart and brain health.</li>
+            <li>Light on oil, making it easy to digest.</li>
+            <li>Tomatoes and lemon are good sources of Vitamin C.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                            Estimated Calories</li>
+            <li>River Fish (200g cooked)            ~300 kcal</li>
+            <li>Tomatoes (2 medium)                 ~44 kcal</li>
+            <li>Mustard Oil (1 tbsp)                ~120 kcal</li>
+            <li>Rice (1 cup cooked)                 ~200 kcal</li>
+            <li>Spices & Herbs                      ~10 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Famous Restaurants Section -->
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Masor Tenga – Assam</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🌾 Paradise Restaurant, Guwahati</div>
+        <div class="card-content open">
+          <img src="state image/Paradise Restaurant, Guwahati.jpg" alt="Paradise Restaurant, Guwahati">
+          <p>One of the oldest and most loved Assamese restaurants, Paradise is a must-visit for authentic Masor Tenga and Assamese thalis.</p>
+          <p><strong>Address:</strong> GS Road, Guwahati, Assam</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3577.502134251501!2d91.76671907493084!3d26.14781079484095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375a5989b1a3d07d%3A0xe9257e2277c12b89!2sParadise%20Hotel%20%26%20Restaurant!5e0!3m2!1sen!2sin!4v1680272500000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍲 Heritage Khorikaa, Guwahati</div>
+        <div class="card-content open">
+          <p>Known for its rustic ambience and traditional Assamese cuisine, Heritage Khorikaa serves delightful Masor Tenga made with Thekera.</p>
+          <p><strong>Address:</strong> Zoo Tiniali, Guwahati, Assam</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3577.6090734498277!2d91.78974127493066!3d26.14330899487371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375a598234e9fcb1%3A0x1f3699029f537d8e!2sHeritage%20Khorikaa!5e0!3m2!1sen!2sin!4v1680272600000!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

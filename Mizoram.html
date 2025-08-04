@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mizoram Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="section-heading">🍽️ Mizoram Food Cuisine</h1>
+
+  <!-- Bai -->
+  <div class="card">
+    <div class="card-header">🥬 Bai (Steamed Mixed Vegetable Stew)</div>
+    <div class="card-content">
+      <p>Bai is a traditional Mizo dish made by boiling vegetables with local herbs and a dash of fermented ingredients. It's nutritious, light, and comforting.</p>
+      <img src="state image/Mizoram-Bai.jpg" alt="Bai with other Mizo food">
+
+      <div class="section-title">🧂 Ingredients:</div>
+      <ul>
+        <li>1 cup spinach or mustard greens</li>
+        <li>1/2 cup sliced bamboo shoots</li>
+        <li>1/2 cup chopped beans</li>
+        <li>1/2 cup zucchini or ridge gourd</li>
+        <li>1 green chili, slit</li>
+        <li>1 small piece of fermented pork (optional)</li>
+        <li>Salt to taste</li>
+        <li>2 cups water</li>
+      </ul>
+
+      <div class="section-title">👨‍🍳 Procedure:</div>
+      <ol>
+        <li>Boil water in a pot and add the chopped vegetables and chili.</li>
+        <li>Add fermented pork if using for extra flavor.</li>
+        <li>Simmer until vegetables are soft and cooked through.</li>
+        <li>Season with salt. Serve hot with rice.</li>
+      </ol>
+
+      <div class="highlight">Flavor: Mild, earthy, and soul-warming with subtle fermented notes.</div>
+
+      <div class="health">
+        <strong>Health Benefits:</strong>
+        <ul>
+          <li>Low in calories and high in fiber.</li>
+          <li>Rich in vitamins and minerals from assorted vegetables.</li>
+          <li>Helps with digestion and boosts immunity.</li>
+        </ul>
+        <strong>Calories:</strong>
+        <ul>
+          <li>Component                       Estimated Calories</li>
+          <li>Mixed Vegetables (1 bowl)      ~100 kcal</li>
+          <li>Fermented Pork (optional, 50g) ~150 kcal</li>
+          <li>Rice (1 cup cooked)            ~200 kcal</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section-heading">📍 Famous Restaurants for Bai – Mizoram</h2>
+
+  <!-- Restaurant 1 -->
+  <div class="card">
+    <div class="card-header">🔥 Zote Bakery & Restaurant, Aizawl</div>
+    <div class="card-content open">
+      <img src="state image/Zote Bakery & Restaurant, Aizawl.jpg" alt="Zote Restaurant Aizawl">
+      <p>A popular local spot in Aizawl, known for traditional Mizo meals like Bai, pork curry, and rice. Affordable and authentic.</p>
+      <p><strong>Address:</strong> Zarkawt, Aizawl, Mizoram</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.0582371543134!2d92.71701167460898!3d23.72721278456866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x374fdb1eb7b3fa25%3A0xb6e9a8b2a2d6ec4e!2sZote%20Bakery%20%26%20Restaurant!5e0!3m2!1sen!2sin!4v1680272800000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <!-- Restaurant 2 -->
+  <div class="card">
+    <div class="card-header">🍛 Mizo Diner, Aizawl</div>
+    <div class="card-content open">
+      <p>A go-to place for Mizo comfort food, the Bai here is served with traditional accompaniments like chutney and pork dishes.</p>
+      <p><strong>Address:</strong> Dawrpui Vengthar, Aizawl, Mizoram</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.010123407061!2d92.71312427460901!3d23.729118684567337!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x374fdb13ae9873c3%3A0x1a78c83a4743c15c!2sDawrpui%20Vengthar!5e0!3m2!1sen!2sin!4v1680272900000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  document.querySelectorAll('.card-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const content = header.nextElementSibling;
+      content.classList.toggle('open');
+    });
+  });
+</script>
+
+</body>
+</html>

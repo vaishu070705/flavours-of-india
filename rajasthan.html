@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rajasthan Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Rajasthan Food Cuisine</h1>
+
+    <!-- Dal Baati Churma -->
+    <div class="card">
+      <div class="card-header">🥘 Dal Baati Churma</div>
+      <div class="card-content">
+        <p>A signature dish of Rajasthan, Dal Baati Churma combines spicy lentils, baked wheat balls (baati), and sweetened crushed wheat (churma) — symbolizing the royal desert flavors of the region.</p>
+        <img src="state image/Rajasthan-Dal Baati Churma.webp" alt="Dal Baati Churma">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li><strong>For Dal:</strong> Mixed lentils (toor, chana, moong)</li>
+          <li>Onions, tomatoes, garlic, green chili, cumin, mustard seeds</li>
+          <li>Red chili, turmeric, garam masala, ghee</li>
+          <li><strong>For Baati:</strong> Wheat flour, ghee, ajwain, salt</li>
+          <li><strong>For Churma:</strong> Crushed baatis, jaggery/sugar, cardamom, dry fruits</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Cook dal with turmeric and salt. Prepare a tadka with garlic, cumin, mustard seeds, and red chili in ghee. Add to dal.</li>
+          <li>Knead dough for baati with wheat flour, ghee, salt. Shape into balls and bake till golden. Dip in ghee.</li>
+          <li>For churma, crush some baatis, mix with jaggery or sugar, cardamom, and ghee. Add chopped dry fruits.</li>
+          <li>Serve all three elements together with extra ghee on top!</li>
+        </ol>
+
+        <div class="highlight">Flavor: Smoky, ghee-laden, hearty, and comforting — with a perfect balance of savory and sweet.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Lentils offer high protein and fiber content.</li>
+            <li>Whole wheat baatis provide complex carbs and energy.</li>
+            <li>Churma adds calories, but also essential minerals from jaggery and nuts.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                       Estimated Calories</li>
+            <li>Dal (1 cup cooked)             ~200 kcal</li>
+            <li>Baati (2 medium pieces)        ~400 kcal</li>
+            <li>Churma (¼ cup)                 ~250 kcal</li>
+            <li>Ghee (1 tbsp)                  ~120 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Dal Baati Churma – Rajasthan</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🔥 Chokhi Dhani, Jaipur</div>
+        <div class="card-content open">
+          <img src="state image/Chokhi Dhani, Jaipur.jpg" alt="Chokhi Dhani">
+          <p>Chokhi Dhani offers an immersive Rajasthani cultural experience with authentic thali meals featuring Dal Baati Churma, served traditionally with generous ghee.</p>
+          <p><strong>Address:</strong> Tonk Road, Jaipur, Rajasthan</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.1999275185323!2d75.78938977462486!3d26.897555362277007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db60b511a2ec9%3A0xe23c1f6a2642d7a5!2sChokhi%20Dhani!5e0!3m2!1sen!2sin!4v1680272600000!5m2!1sen!2sin" 
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍛 Shri Thal Village Restaurant, Jodhpur</div>
+        <div class="card-content open">
+          <p>A warm, local-style restaurant known for its thali meals with an excellent serving of traditional Dal Baati Churma.</p>
+          <p><strong>Address:</strong> Near Jalori Gate Circle, Jodhpur, Rajasthan</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3584.572347529961!2d73.01727157458513!3d26.285191689922374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39418df325acdbcb%3A0xc1c5f58c16d9a685!2sShri%20Thal%20Village%20Restaurant!5e0!3m2!1sen!2sin!4v1680272700000!5m2!1sen!2sin" 
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sikkim Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Sikkim Food Cuisine</h1>
+
+    <!-- Phagshapa -->
+    <div class="card">
+      <div class="card-header">🥓 Phagshapa (Pork with Radish)</div>
+      <div class="card-content">
+        <p>Phagshapa is a traditional Sikkimese dish made with strips of pork fat, radish, and dried red chilies—packed with flavor and low in oil.</p>
+        <img src="state image/Sikkim-Phagshapa.png" alt="Phagshapa">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>500g pork belly (sliced)</li>
+          <li>1 cup sliced radish</li>
+          <li>6–7 dry red chilies</li>
+          <li>1 tbsp chopped ginger</li>
+          <li>2 garlic cloves</li>
+          <li>1 tsp turmeric powder</li>
+          <li>Salt to taste</li>
+          <li>Water as needed</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Boil pork with turmeric and salt till tender.</li>
+          <li>In a pan, dry roast red chilies and garlic, crush them into a paste.</li>
+          <li>Add pork and sliced radish to the pan, followed by chili-garlic paste.</li>
+          <li>Simmer with a little water until radish is soft and flavors blend.</li>
+          <li>Serve hot with steamed rice.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Mildly spicy with rich pork fat and earthy radish tones.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Pork provides healthy fats and protein.</li>
+            <li>Radish helps with digestion and detoxification.</li>
+            <li>Minimal oil use makes it light on the stomach.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                       	Estimated Calories</li>
+            <li>Pork Belly (150g cooked)        ~450 kcal</li>
+            <li>Radish (1 cup)                  ~20 kcal</li>
+            <li>Red Chilies & Spices            ~15 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Phagshapa – Sikkim</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🔥 The Taste of Tibet, Gangtok</div>
+        <div class="card-content open">
+          <img src="state image/The Taste of Tibet, Gangtok.jpeg" alt="Taste of Tibet">
+          <p>Known for authentic Tibetan and Sikkimese fare, this place offers a rustic take on Phagshapa with perfect spice balance.</p>
+          <p><strong>Address:</strong> MG Marg, Gangtok, Sikkim</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28701.72183921277!2d88.6011894!3d27.3257396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e6a50c2497c49f%3A0x934b1a0ce029172d!2sTaste%20Of%20Tibet!5e0!3m2!1sen!2sin!4v1680272400000!5m2!1sen!2sin" 
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍛 Nimtho Restaurant, Gangtok</div>
+        <div class="card-content open">
+          <p>Experience traditional Sikkimese thalis with a generous serving of Phagshapa at this cozy, local-favorite eatery.</p>
+          <p><strong>Address:</strong> Tibet Road, Gangtok, Sikkim</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28701.72183921277!2d88.6101012!3d27.3257396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e6a50c2497c49f%3A0x40de84c5f12d7488!2sNimtho!5e0!3m2!1sen!2sin!4v1680272500000!5m2!1sen!2sin" 
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

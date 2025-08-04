@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Madhya Pradesh Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Madhya Pradesh Food Cuisine</h1>
+
+    <!-- Dal Bafla -->
+    <div class="card">
+      <div class="card-header">🥘 Dal Bafla (Wheat Dumplings with Lentil Curry)</div>
+      <div class="card-content">
+        <p>Dal Bafla is a savory dish from Madhya Pradesh, made of wheat dough balls (bafla) boiled and baked, then soaked in ghee and served with spicy toor dal (pigeon pea curry). It's rich, earthy, and deeply satisfying.</p>
+        <img src="state image/Madhyapradesh-Dal Bafla.webp" alt="Dal Bafla">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>2 cups wheat flour</li>
+          <li>1/2 cup semolina (optional, for texture)</li>
+          <li>1/4 tsp carom seeds (ajwain)</li>
+          <li>Salt to taste, ghee for soaking</li>
+          <li>1 cup toor dal (split pigeon peas)</li>
+          <li>Turmeric, chili powder, garlic, cumin, mustard seeds, curry leaves</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Knead wheat flour with ajwain, salt, and water into a firm dough. Make small balls (baflas).</li>
+          <li>Boil baflas in water until they float. Then bake or roast until golden.</li>
+          <li>Prepare dal by pressure cooking toor dal and tempering with spices, garlic, and curry leaves.</li>
+          <li>Dip hot baflas in ghee and serve with spicy dal and chutney.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Earthy, spicy, buttery — a true comfort food of Madhya Pradesh.</div>
+
+        <div class="health">
+          <strong>Health Facts:</strong>
+          <ul>
+            <li>Toor dal provides plant-based protein and fiber.</li>
+            <li>Whole wheat dumplings offer complex carbs and energy.</li>
+            <li>Use less ghee for a lighter version or enjoy guilt-free during celebrations.</li>
+          </ul>
+          <strong>Calories (Approx):</strong>
+          <ul>
+            <li>Dal (1 bowl): ~250 kcal</li>
+            <li>Bafla (2 pieces with ghee): ~450 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Famous Restaurants Section -->
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Dal Bafla – Madhya Pradesh</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🍴 Rajhans Dal Bafla, Indore</div>
+        <div class="card-content open">
+          <img src="state image/Rajhans Dal Bafla, Indore.avif" alt="Rajhans Dal Bafla">
+          <p>Rajhans is renowned for its authentic and flavorful Dal Bafla served with chutneys and sides in a traditional thali style.</p>
+          <p><strong>Address:</strong> Sarafa Bazaar, Indore, Madhya Pradesh</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.135826831558!2d75.85330011445756!3d22.724276385119014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fc7a9a8ddcaf%3A0x2434c1166a4aa68a!2sRajhans%20Dal%20Bafla!5e0!3m2!1sen!2sin!4v1680273400000!5m2!1sen!2sin" 
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🥘 Hotel Shreemaya, Indore</div>
+        <div class="card-content open">
+          <p>Shreemaya’s hygienic and flavorful buffet includes seasonal specialties like Dal Bafla, perfect for travelers and locals alike.</p>
+          <p><strong>Address:</strong> A.B. Road, Indore, Madhya Pradesh</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.361874171985!2d75.87935581445735!3d22.71476028512389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fc65c7ff8f5b%3A0x1a5f31fc30b137d2!2sShreemaya%20Hotel!5e0!3m2!1sen!2sin!4v1680273500000!5m2!1sen!2sin" 
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

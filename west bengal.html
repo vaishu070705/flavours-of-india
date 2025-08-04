@@ -1,0 +1,108 @@
+ <!DOCTYPE html>
+        <html lang="en">
+        <head>
+          <meta charset="UTF-8" />
+          <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+          <title>West Bengal Cuisine</title>
+          <link rel="stylesheet" href="state.css">
+        </head>
+        <body>
+        
+          <div class="container">
+            <h1 class="section-heading">🍽️ West Bengal Food Cuisine</h1>
+        
+            <!-- Shorshe Ilish -->
+            <div class="card">
+              <div class="card-header">🐟 Shorshe Ilish (Hilsa in Mustard Gravy)</div>
+              <div class="card-content">
+                <p>Shorshe Ilish is an iconic Bengali dish made with Hilsa fish cooked in a mustard seed-based gravy. It’s a beloved delicacy especially enjoyed during monsoons.</p>
+                <img src="state image/West bengal-Shorshe Ilish.jpg" alt="Shorshe Ilish">
+        
+                <div class="section-title">🧂 Ingredients:</div>
+                <ul>
+                  <li>500g Hilsa fish (Ilish)</li>
+                  <li>2 tbsp mustard seeds</li>
+                  <li>2 green chilies</li>
+                  <li>4 tbsp mustard oil</li>
+                  <li>1/2 tsp turmeric powder</li>
+                  <li>Salt to taste</li>
+                  <li>Water as needed</li>
+                </ul>
+        
+                <div class="section-title">👨‍🍳 Procedure:</div>
+                <ol>
+                  <li>Soak mustard seeds and grind into a smooth paste with green chilies.</li>
+                  <li>Clean the Hilsa fish and marinate with salt and turmeric.</li>
+                  <li>Heat mustard oil, lightly fry fish pieces and remove.</li>
+                  <li>Add mustard paste and a bit of water into the same pan, cook for a few minutes.</li>
+                  <li>Add the fish back, cover and cook for 5–7 minutes until soft and flavorful.</li>
+                  <li>Serve hot with steamed rice.</li>
+                </ol>
+        
+                <div class="highlight">Flavor: Rich, pungent, and intensely mustardy — a signature Bengali taste.</div>
+        
+                <div class="health">
+                  <strong>Health Benefits:</strong>
+                  <ul>
+                    <li>Hilsa is rich in omega-3 and essential fatty acids.</li>
+                    <li>Mustard seeds are packed with antioxidants and anti-inflammatory properties.</li>
+                    <li>Minimal spices make it easy on the stomach.</li>
+                  </ul>
+                  <strong>Calories:</strong>
+                  <ul>
+                    <li>Component                            Estimated Calories</li>
+                    <li>Hilsa Fish (200g cooked)            ~400 kcal</li>
+                    <li>Mustard Oil (4 tbsp)                ~480 kcal</li>
+                    <li>Mustard Seeds & Spices              ~50 kcal</li>
+                    <li>Rice (1 cup cooked)                 ~200 kcal</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+        
+            <!-- Famous Restaurants Section -->
+            <div class="container">
+              <h2 class="section-heading">📍 Famous Restaurants for Shorshe Ilish – West Bengal</h2>
+        
+              <!-- Restaurant 1 -->
+              <div class="card">
+                <div class="card-header">🍴 6 Ballygunge Place, Kolkata</div>
+                <div class="card-content open">
+                  <img src="state image/6 Ballygunge Place, Kolkata.jpg" alt="6 Ballygunge Place">
+                  <p>Known for its elegant ambience and traditional Bengali cuisine, this restaurant is a hot favorite for authentic Shorshe Ilish.</p>
+                  <p><strong>Address:</strong> 6, Ballygunge Place, Kolkata, West Bengal</p>
+                  <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.8690509468585!2d88.36136431443242!3d22.589627185173347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276c42f7ae1f3%3A0x2f16e1791f86c62a!2s6%20Ballygunge%20Place!5e0!3m2!1sen!2sin!4v1680272800000!5m2!1sen!2sin" 
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                  </iframe>
+                </div>
+              </div>
+        
+              <!-- Restaurant 2 -->
+              <div class="card">
+                <div class="card-header">🥘 Bhojohori Manna, Kolkata</div>
+                <div class="card-content open">
+                  <p>This casual dining spot offers soulful Bengali food with homestyle flavors — especially their seasonal Shorshe Ilish.</p>
+                  <p><strong>Address:</strong> Ekdalia, Gariahat, Kolkata, West Bengal</p>
+                  <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.732100843237!2d88.35824771443259!3d22.59474778517089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276b7f7bb4441%3A0xbb395abb7dceabf!2sBhojohori%20Manna!5e0!3m2!1sen!2sin!4v1680272900000!5m2!1sen!2sin" 
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                  </iframe>
+                </div>
+              </div>
+        
+            </div>
+          </div>
+        
+          <script>
+            document.querySelectorAll('.card-header').forEach(header => {
+              header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                content.classList.toggle('open');
+              });
+            });
+          </script>
+        
+        </body>
+        </html>
+        

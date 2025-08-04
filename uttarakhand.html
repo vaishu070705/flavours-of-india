@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uttarakhand Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="section-heading">🍽️ Uttarakhand Food Cuisine</h1>
+
+  <!-- Kafuli -->
+  <div class="card">
+    <div class="card-header">🥬 Kafuli (Spinach Curry)</div>
+    <div class="card-content">
+      <p>Kafuli is a traditional Pahari dish made with spinach and fenugreek leaves, slow-cooked with local spices and served with rice or roti. It's nutritious, comforting, and deeply rooted in Garhwali culture.</p>
+      <img src="state image/i0vauby5er.webp" alt="Kafuli - Uttarakhand Cuisine">
+
+      <div class="section-title">🧂 Ingredients:</div>
+      <ul>
+        <li>2 cups spinach leaves (palak)</li>
+        <li>1/2 cup fenugreek leaves (optional)</li>
+        <li>2 tbsp rice flour or wheat flour</li>
+        <li>1 green chili</li>
+        <li>1/2 inch ginger</li>
+        <li>1/2 tsp cumin seeds</li>
+        <li>1/2 tsp turmeric powder</li>
+        <li>Salt to taste</li>
+        <li>2 tbsp mustard oil or ghee</li>
+        <li>1/2 cup water</li>
+      </ul>
+
+      <div class="section-title">👨‍🍳 Procedure:</div>
+      <ol>
+        <li>Boil spinach and fenugreek leaves with green chili and ginger. Let cool, then blend into a smooth paste.</li>
+        <li>Heat mustard oil, add cumin seeds and turmeric.</li>
+        <li>Add the blended greens paste and cook for 5 minutes on medium flame.</li>
+        <li>Mix rice flour in water to make a slurry. Add to the curry and cook until it thickens.</li>
+        <li>Add salt and simmer for another 2–3 minutes. Serve hot with steamed rice or roti.</li>
+      </ol>
+
+      <div class="highlight">Flavor: Earthy, smooth, and mildly spiced with a unique mustardy warmth.</div>
+
+      <div class="health">
+        <strong>Health Benefits:</strong>
+        <ul>
+          <li>Rich in iron, calcium, and antioxidants from leafy greens.</li>
+          <li>Low-calorie and gut-friendly due to minimal oil and spices.</li>
+        </ul>
+        <strong>Calories:</strong>
+        <ul>
+          <li>Component                            Estimated Calories</li>
+          <li>Spinach & Fenugreek (1.5 cups)      ~60 kcal</li>
+          <li>Rice/Wheat Flour (2 tbsp)           ~50 kcal</li>
+          <li>Mustard Oil (1 tbsp)                ~120 kcal</li>
+          <li>Spices & Herbs                      ~10 kcal</li>
+          <li>Served with Rice (1 cup)            ~200 kcal</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2 class="section-heading">📍 Famous Restaurants for Kafuli – Uttarakhand</h2>
+
+    <!-- Restaurant 1 -->
+    <div class="card">
+      <div class="card-header">🏞️ Pahadi House, Dehradun</div>
+      <div class="card-content open">
+        <img src="state image/72b3de124cf0f74f058c1be3fbef17ba.avif" alt="Pahadi House Dehradun">
+        <p>A cozy, rustic spot that serves authentic Garhwali and Kumaoni dishes. Their Kafuli is thick, green, and flavorful — just like it’s made in the hills.</p>
+        <p><strong>Address:</strong> Race Course, Dehradun, Uttarakhand</p>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3441.206588492487!2d78.0421045747922!3d30.31649520697098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3909293abf1cc43d%3A0xa4ec4a03ab57641a!2sPahadi%20House!5e0!3m2!1sen!2sin!4v1680272800000!5m2!1sen!2sin" 
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Restaurant 2 -->
+    <div class="card">
+      <div class="card-header">🥘 Zayka Restaurant, Nainital</div>
+      <div class="card-content open">
+        <p>Located near Mall Road, Zayka offers a dedicated menu of local cuisine including Kafuli and other Kumaoni delights.</p>
+        <p><strong>Address:</strong> Mallital, Nainital, Uttarakhand</p>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3431.4126315993024!2d79.45699717480358!3d29.391140575303225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39a0a2fdbaf58a9f%3A0x5a85d3fda86e5e7b!2sZayka%20Restaurant!5e0!3m2!1sen!2sin!4v1680272900000!5m2!1sen!2sin"
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.card-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const content = header.nextElementSibling;
+      content.classList.toggle('open');
+    });
+  });
+</script>
+
+</body>
+</html>

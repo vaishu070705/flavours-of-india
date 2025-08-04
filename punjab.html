@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Punjab Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Punjab Food Cuisine</h1>
+
+    <!-- Sarson da Saag & Makki di Roti -->
+    <div class="card">
+      <div class="card-header">🌿 Sarson da Saag with Makki di Roti</div>
+      <div class="card-content">
+        <p>A winter delicacy from Punjab, Sarson da Saag is made with mustard greens and served with cornmeal flatbread (Makki di Roti), topped with homemade white butter.</p>
+        <img src="state image/Sarson-ka-Saag-aur-Makki-ki-Roti-Recipe-resized.avif" alt="Sarson da Saag and Makki di Roti">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>500g mustard leaves (sarson), cleaned and chopped</li>
+          <li>100g spinach and bathua (optional), chopped</li>
+          <li>2 green chilies</li>
+          <li>1 onion, chopped</li>
+          <li>1-inch ginger, 4-5 garlic cloves</li>
+          <li>2 tbsp maize flour (makki ka atta)</li>
+          <li>2 tbsp ghee or butter</li>
+          <li>Salt to taste</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Boil mustard greens, spinach, and bathua with green chilies for 30–40 mins.</li>
+          <li>Blend the cooked greens coarsely and set aside.</li>
+          <li>In ghee, sauté chopped onion, garlic, and ginger till golden brown.</li>
+          <li>Add maize flour and sauté for 2 mins.</li>
+          <li>Mix in the blended greens and simmer for 15–20 mins, stirring occasionally.</li>
+          <li>Serve hot with Makki di Roti and a dollop of white butter.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Earthy, buttery, and comforting with a rustic Punjabi touch.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>High in iron and fiber from mustard greens and spinach.</li>
+            <li>Rich in antioxidants and vitamins A, C, and K.</li>
+            <li>Makki flour is gluten-free and energy-rich.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                          Estimated Calories</li>
+            <li> Sarson da Saag (1 cup)           ~180 kcal</li>
+            <li> Makki di Roti (1 medium)         ~150 kcal</li>
+            <li> White Butter (1 tbsp)            ~100 kcal</li>
+            <li> Ghee for sautéing                ~120 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Sarson da Saag – Punjab</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🥘 Pal Dhaba, Chandigarh</div>
+        <div class="card-content open">
+          <img src="state image/pal-dhaba-1577961724.jpg" alt="Pal Dhaba, Chandigarh">
+          <p>Famous for authentic North Indian and Punjabi cuisine. Their winter-special Sarson da Saag is rustic, creamy, and delicious.</p>
+          <p><strong>Address:</strong> Sector 28, Chandigarh, Punjab</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.5773138323356!2d76.80045227488844!3d30.73653668555957!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fedc71f9cf5c9%3A0x70b98ff4a545ac7c!2sPal%20Dhaba!5e0!3m2!1sen!2sin!4v1680272400000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍴 Brothers Dhaba, Amritsar</div>
+        <div class="card-content open">
+          <p>A popular stop near the Golden Temple, known for classic Punjabi dishes like Sarson da Saag with homemade Makki di Roti and butter.</p>
+          <p><strong>Address:</strong> Near Town Hall, Amritsar, Punjab</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.755431675154!2d74.8692543748883!3d31.633980045059695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391964df5b9db115%3A0x6fbc885e733dcf8e!2sBrothers%20Dhaba!5e0!3m2!1sen!2sin!4v1680272500000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

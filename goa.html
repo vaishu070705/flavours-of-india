@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Goa Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Goan Food Cuisine</h1>
+
+    <!-- Goan Fish Curry -->
+    <div class="card">
+      <div class="card-header">🐟 Goan Fish Curry</div>
+      <div class="card-content">
+        <p>A staple in Goan homes, this tangy and spicy fish curry made with coconut milk and kokum is a burst of coastal flavors.</p>
+        <img src="state image/Goa-Goan fish curry.jpg" alt="Goan Fish Curry">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>500g fish (pomfret or mackerel preferred)</li>
+          <li>1 cup coconut milk</li>
+          <li>1 onion, finely chopped</li>
+          <li>2 green chilies, slit</li>
+          <li>1 tbsp ginger garlic paste</li>
+          <li>1 tsp turmeric powder</li>
+          <li>1 tbsp red chili powder</li>
+          <li>2 kokum pieces or tamarind pulp</li>
+          <li>1 tsp coriander powder</li>
+          <li>Salt and oil to taste</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Heat oil and sauté onions until translucent.</li>
+          <li>Add ginger garlic paste, spices, and cook until aromatic.</li>
+          <li>Pour in coconut milk and bring to a simmer.</li>
+          <li>Add kokum and cleaned fish pieces.</li>
+          <li>Simmer gently for 8–10 minutes until fish is cooked through.</li>
+          <li>Serve hot with steamed rice.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Tangy, coconut-rich, and slightly spicy with coastal undertones.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Fish is rich in omega-3 fatty acids and protein.</li>
+            <li>Coconut milk provides healthy fats and adds creaminess.</li>
+            <li>Spices aid in metabolism and digestion.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                         Estimated Calories</li>
+            <li> Fish (200g cooked)               ~250 kcal</li>
+            <li> Coconut Milk (1 cup)             ~445 kcal</li>
+            <li> Onion and Spices                 ~80 kcal</li>
+            <li> Oil (1 tbsp)                     ~120 kcal</li>
+            <li> Steamed Rice (1 cup cooked)      ~200 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Goan Fish Curry – Goa</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🌴 Mum’s Kitchen, Panaji</div>
+        <div class="card-content open">
+          <img src="state image/Mum’s Kitchen, Panaji.jpg" alt="Mum's Kitchen, Goa">
+          <p>Renowned for reviving traditional Goan recipes, Mum’s Kitchen is a local gem offering authentic Goan Fish Curry and seafood delicacies.</p>
+          <p><strong>Address:</strong> Dr. Dada Vaidya Rd, Panaji, Goa</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.542671117822!2d73.82956457472745!3d15.49096405544462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfc08617b43e15%3A0xe5d28b1ef8db9290!2sMum&#39;s%20Kitchen!5e0!3m2!1sen!2sin!4v1680272600000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🍤 Ritz Classic, Panaji</div>
+        <div class="card-content open">
+          <p>A must-visit for seafood lovers, Ritz Classic is famous for its fish thalis and Goan Fish Curry. Always bustling with locals and tourists!</p>
+          <p><strong>Address:</strong> 18th June Rd, Panaji, Goa</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.507506631231!2d73.82931777472752!3d15.4922330554394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfc086bff3dfd3%3A0x570e6bb6214f0e10!2sRitz%20Classic%2C%20Panaji!5e0!3m2!1sen!2sin!4v1680272700000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

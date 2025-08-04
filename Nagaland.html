@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nagaland Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="section-heading">🍽️ Nagaland Food Cuisine</h1>
+
+  <!-- Smoked Pork with Bamboo Shoot -->
+  <div class="card">
+    <div class="card-header">🥓 Smoked Pork with Bamboo Shoot</div>
+    <div class="card-content">
+      <p>This is one of Nagaland’s most iconic dishes. It combines traditionally smoked pork with fermented bamboo shoot, delivering a strong and tangy flavor unique to Naga cuisine.</p>
+      <img src="state image/Smoked Pork in Bamboo.webp" alt="Smoked Pork with Bamboo Shoot">
+
+      <div class="section-title">🧂 Ingredients:</div>
+      <ul>
+        <li>500g smoked pork (cut into chunks)</li>
+        <li>1 cup fermented bamboo shoot</li>
+        <li>4-5 Naga chilies or dried red chilies</li>
+        <li>1 medium onion, chopped</li>
+        <li>4 garlic cloves, crushed</li>
+        <li>1 thumb-sized piece of ginger, grated</li>
+        <li>Salt to taste</li>
+        <li>Water as required</li>
+      </ul>
+
+      <div class="section-title">👨‍🍳 Procedure:</div>
+      <ol>
+        <li>Boil the pork with salt, onion, garlic, and ginger until tender.</li>
+        <li>Add the bamboo shoot and Naga chilies to the pot.</li>
+        <li>Simmer everything together until flavors are well blended and the gravy thickens slightly.</li>
+        <li>Adjust salt and serve hot with steamed rice.</li>
+      </ol>
+
+      <div class="highlight">Flavor: Smoky, tangy, and spicy with earthy fermented notes.</div>
+
+      <div class="health">
+        <strong>Health Benefits:</strong>
+        <ul>
+          <li>Fermented bamboo shoots aid digestion and gut health.</li>
+          <li>Pork provides high-quality protein and B vitamins.</li>
+          <li>Chilies boost metabolism and immunity.</li>
+        </ul>
+        <strong>Calories:</strong>
+        <ul>
+          <li>Component                       	Estimated Calories</li>
+          <li>Smoked Pork (200g)                ~450 kcal</li>
+          <li>Bamboo Shoot (1 cup)              ~30 kcal</li>
+          <li>Onion, Garlic, Ginger (combined)  ~50 kcal</li>
+          <li>Oil (if used, 1 tbsp)             ~120 kcal</li>
+          <li>Total                              ~650 kcal per serving</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2 class="section-heading">📍 Famous Restaurants for Naga Cuisine – Nagaland</h2>
+
+    <!-- Restaurant 1 -->
+    <div class="card">
+      <div class="card-header">🔥 Dzukou Tribal Kitchen, Dimapur</div>
+      <div class="card-content open">
+        <img src="state image/Dzukou Tribal Kitchen, Dimapur.webp" alt="Dzukou Tribal Kitchen, Dimapur">
+        <p>Celebrated for its authentic tribal flavors, Dzukou offers a taste of Naga heritage through dishes like Smoked Pork with Bamboo Shoot.</p>
+        <p><strong>Ambience:</strong> Rustic tribal decor with homely vibes.</p>
+        <p><strong>Address:</strong> Purana Bazaar, Dimapur, Nagaland</p>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.3943239633486!2d93.71928501499867!3d25.906162483569926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3746d2a92b5ee0a9%3A0x6aa63aa21f1d258f!2sDzukou%20Tribal%20Kitchen!5e0!3m2!1sen!2sin!4v1680288800000!5m2!1sen!2sin"
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Restaurant 2 -->
+    <div class="card">
+      <div class="card-header">🍛 Ethnic Table, Kohima</div>
+      <div class="card-content open">
+        <p>A charming spot in Kohima that focuses on showcasing regional Naga dishes with modern presentation. Try their pork thali for the full experience.</p>
+        <p><strong>Address:</strong> Near PR Hill, Kohima, Nagaland</p>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.012199980001!2d94.1086942149989!3d25.67122198360225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3746e1c6e943fe5d%3A0xe676b6329d10e69b!2sEthnic%20Table!5e0!3m2!1sen!2sin!4v1680288900000!5m2!1sen!2sin"
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.card-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const content = header.nextElementSibling;
+      content.classList.toggle('open');
+    });
+  });
+</script>
+
+</body>
+</html>

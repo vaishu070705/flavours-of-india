@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gujarat Cuisine</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Gujarati Food Cuisine</h1>
+
+    <!-- Undhiyu -->
+    <div class="card">
+      <div class="card-header">🥘 Undhiyu</div>
+      <div class="card-content">
+        <p>Undhiyu is a traditional Gujarati mixed vegetable dish cooked with winter vegetables, fenugreek dumplings, and spices in an upside-down clay pot – hence the name "Undhu" (meaning upside down in Gujarati).</p>
+        <img src="state image/gujarat-Kathiyawadi undhiyu.jpg" alt="Undhiyu">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>1 cup surti papdi (hyacinth beans)</li>
+          <li>1/2 cup valor papdi (broad beans)</li>
+          <li>1/2 cup baby potatoes, halved</li>
+          <li>1/2 cup purple yam (kand), cubed</li>
+          <li>1/2 cup raw banana, sliced</li>
+          <li>1/2 cup methi muthia (fenugreek dumplings)</li>
+          <li>1/4 cup grated coconut</li>
+          <li>1 tbsp ginger-green chili paste</li>
+          <li>1 tsp turmeric powder</li>
+          <li>2 tbsp coriander-cumin powder</li>
+          <li>2 tbsp oil, salt, and jaggery to taste</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Mix all vegetables with masala (spices, ginger-chili paste, coconut, and jaggery).</li>
+          <li>Add oil to a deep pan, layer the vegetables and muthia, and cook covered on low flame.</li>
+          <li>Stir occasionally until all vegetables are soft and flavors are absorbed (about 30–40 min).</li>
+          <li>Garnish with coriander and serve hot with puris or roti.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Sweet, spicy, earthy, and aromatic – a true celebration of Gujarati winter flavors.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Packed with fiber and vitamins from seasonal vegetables.</li>
+            <li>Fenugreek helps regulate blood sugar and cholesterol.</li>
+            <li>Low in fat, especially when steamed or cooked with minimal oil.</li>
+          </ul>
+          <strong>Calories:</strong>
+          <ul>
+            <li>Component                            Estimated Calories</li>
+            <li> Mixed Veggies (1.5 cups)            ~180 kcal</li>
+            <li> Methi Muthia (4 pcs)                ~150 kcal</li>
+            <li> Coconut and Spices                  ~100 kcal</li>
+            <li> Oil (1 tbsp)                        ~120 kcal</li>
+            <li> Puri (2 small)                      ~260 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-heading">📍 Famous Restaurants for Undhiyu – Gujarat</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🍛 Agashiye, Ahmedabad</div>
+        <div class="card-content open">
+          <img src="state image/Agashiye-Restaurant.jpg" alt="Agashiye Restaurant, Ahmedabad">
+          <p>Agashiye is a heritage rooftop restaurant offering authentic Gujarati thalis with seasonal dishes like Undhiyu in a charming ambiance.</p>
+          <p><strong>Address:</strong> The House of MG, Sidi Saiyad Jali, Ahmedabad, Gujarat</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.101595481639!2d72.58055567478055!3d23.022505879168708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e84fbdfc2e72d%3A0x5b1d1d8e7419172f!2sAgashiye!5e0!3m2!1sen!2sin!4v1680273100000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Restaurant 2 -->
+      <div class="card">
+        <div class="card-header">🥄 Gordhan Thal, Ahmedabad</div>
+        <div class="card-content open">
+          <p>Gordhan Thal is known for its lavish Gujarati thali, featuring traditional dishes like Undhiyu, khichdi, kadhi, and sweets, served in a royal setting.</p>
+          <p><strong>Address:</strong> S.G. Highway, Ahmedabad, Gujarat</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.854804135664!2d72.51473487478084!3d23.02992407916469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8372e31a37a1%3A0x7e10b251255c36c5!2sGordhan%20Thal!5e0!3m2!1sen!2sin!4v1680273200000!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

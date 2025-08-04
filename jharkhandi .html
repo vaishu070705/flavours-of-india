@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jharkhand Cuisine - Chilka Roti</title>
+  <link rel="stylesheet" href="state.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="section-heading">🍽️ Jharkhand Food Cuisine</h1>
+
+    <!-- Chilka Roti -->
+    <div class="card">
+      <div class="card-header">🌾 Chilka Roti</div>
+      <div class="card-content">
+        <p>Chilka Roti is a traditional dish from Jharkhand made from a blend of rice and chana dal. It is a savory pancake/roti typically served with chutney or sabzi.</p>
+        <img src="state image/chilka-roti-recipe-main-photo.jpg" alt="Chilka Roti">
+
+        <div class="section-title">🧂 Ingredients:</div>
+        <ul>
+          <li>1 cup rice (soaked for 4–5 hours)</li>
+          <li>1/2 cup chana dal (soaked for 4–5 hours)</li>
+          <li>1 onion, finely chopped</li>
+          <li>2 green chilies, chopped</li>
+          <li>1 tsp cumin seeds</li>
+          <li>Salt to taste</li>
+          <li>Oil for cooking</li>
+        </ul>
+
+        <div class="section-title">👨‍🍳 Procedure:</div>
+        <ol>
+          <li>Grind soaked rice and dal into a coarse batter with little water.</li>
+          <li>Mix in chopped onions, green chilies, cumin seeds, and salt.</li>
+          <li>Heat a tawa and pour a ladle of batter, spreading gently like a pancake.</li>
+          <li>Drizzle some oil and cook on both sides until golden brown.</li>
+          <li>Serve hot with tomato or coriander chutney.</li>
+        </ol>
+
+        <div class="highlight">Flavor: Earthy, wholesome, and mildly spiced — great for breakfast or dinner.</div>
+
+        <div class="health">
+          <strong>Health Benefits:</strong>
+          <ul>
+            <li>Good source of plant protein and fiber.</li>
+            <li>Low in fat and naturally gluten-free.</li>
+            <li>Chana dal supports digestive health.</li>
+          </ul>
+          <strong>Calories (approx per roti):</strong>
+          <ul>
+            <li>Rice & Dal Mix (1 roti)         ~160 kcal</li>
+            <li>Onion & Spices                 ~15 kcal</li>
+            <li>Cooking Oil (1 tsp)            ~40 kcal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Famous Restaurants Section -->
+    <div class="container">
+      <h2 class="section-heading">📍 Where to Try Chilka Roti – Jharkhand</h2>
+
+      <!-- Restaurant 1 -->
+      <div class="card">
+        <div class="card-header">🥣 Tribal Thali Restaurant, Ranchi</div>
+        <div class="card-content open">
+          <img src="state image/maxresdefault.jpg" alt="Tribal Thali Ranchi">
+          <p>Known for serving authentic tribal dishes, this place offers traditional Chilka Roti with flavorful accompaniments.</p>
+          <p><strong>Address:</strong> Morabadi, Ranchi, Jharkhand</p>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.6637321517954!2d85.3397196748241!3d23.349742306781282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e1db0cfc5671%3A0x8a560c62447434b2!2sMorabadi%20Ground!5e0!3m2!1sen!2sin!4v1680281234567!5m2!1sen!2sin"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.card-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>
